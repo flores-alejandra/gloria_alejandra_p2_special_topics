@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Special Topics: 3D Design & Physical Computing Winter 2026</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+body,h1,h2,h3,h4,h5 {
+  font-family: "Poppins", sans-serif
+  }
+body {
+  font-size:16px;
+  }
+h1 { 
+  font-size:30px;
+  }
+h2 {
+  font-size:25px;
+  }
+  h3 {
+  font-size:18px;
+  }
+img {
+  width: 100%;
+  height: 100%;
+}
+.grid {
+  display: inline-grid;
+  grid-template-columns: auto auto auto;
+}
+.w3-half img{
+  margin-bottom:-6px;
+  margin-top:16px;
+  opacity:0.8;
+  cursor:pointer
+  } */
+.w3-half img:hover{
+  opacity:1
+  }
+
+.container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    padding-top: 56.25%;
+    /* 16:9 Aspect Ratio (divide 9 by 16 = 0.5625) */
+}
+.responsive-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+}
+</style>
+<body>
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-light-grey w3-collapse w3-top w3-large w3-padding" style="z-index:3;width:200px;font-weight:bold;" id="mySidebar"><br>
+  <a href="javascript:void(0)" onclick="w3_close()" class="w3-button w3-display-topleft" style="display:none;font-size:22px"></a>
+  <div class="w3-container">
+    <h3 class="w3-padding-64"><b>IXD<br>DESN 34665<br> Winter 2026</b></h3>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#Home" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a> 
+    <a href="#Module1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Module 2</a> 
+    <a href="#Activity1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Action Research Cycle 1</a> 
+    <a href="#Activity2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Action Research Cycle 2</a> 
+    <a href="#Workshop1" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 1</a>
+    <a href="#Workshop2" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Workshop 2</a>
+    <a href="#ProjectPrototype" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Project Prototype</a> 
+  </div>
+</nav>
+
+<!-- Top menu on small screens
+<header class="w3-container w3-top w3-xlarge w3-padding">
+  <a href="javascript:void(0)" class="w3-button w3-red w3-margin-right" onclick="w3_open()">☰</a>
+  <span>Menu</span>
+</header> -->
+
+<!-- 
+  if you want to link your image to a video use one of the following alt links as an example:
+
+  alt="test1Lorem ipsum dolor sit amet, consectetur adipiscing elit test1Lorem ipsum dolor sit amet, consectetur adipiscing elit <a href='https://www.youtube.com/embed/tgbNymZ7vqY' target='_blank'><p>Project Video Link</p></a>"> 
+  alt="test2Lorem ipsum dolor sit amet, consectetur adipiscing elit <div class='container'><iframe class='responsive-iframe' src='https://www.youtube.com/embed/tgbNymZ7vqY'></iframe></div>">
+
+-->
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<div class="w3-main" style="margin-left:220px;margin-right:20px">
+
+  <!-- Header -->
+  <div class="w3-container" style="margin-top:80px" id="default">
+    <h1 class="w3-jumbo" id="Home"><b>Special Topics Module 2</b></h1>
+    <h1 class="w3-xxxlarge w3-text-blue"><b>Research & Activity Documentation</b></h1>
+      <h1 class="w3-xxxlarge w3-text-blue"><b>Gloria Alejandra Flores</b></h1>
+    <hr style="width:50px;border:5px solid grey" class="w3-round">
+  </div>
+  <!-- Boilerplate -->
+  <div id="Module1" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Module 2</h2>
+    <h3>During this module we focused on defining and testing the sensors, defining our target audience, iterate and test our UX/UI.
+    </h3>
+  </div>
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="Workshop1" class="w3-row-padding">
+    <h2>Workshop 1</h2>
+    <p>I followed the instructions in the Raspberry Pi offcial manual and 2 YouTube tutorials to assemble the Raspberry Pi, and  to understand what each component of the board was for. With the CanaKit assembled, the next step was flashing Raspberry Pi OS onto the SD card using Raspberry Pi Imager
+    </p>
+    <div class="grid">
+      <img src="images/Workshop1/w1.1.png" style="width:100%" onclick="onClick(this)" alt="After researching on the best sensors, I chose to order the Raspberry Pi 4 Model B from CanaKit, containing all the hardware necessary">
+      <img src="images/Workshop1/w1.2.png" style="width:100%" onclick="onClick(this)" alt="assembled the RaspberryPi following YouTube Videos and the CanaKit's manual">
+      <img src="images/Workshop1/w1.3.png" style="width:100%" onclick="onClick(this)" alt="Installed Raspberry Pi's software for first boot">
+    </div>
+    <h2>Project Management</h2>
+    <p>We met weekly on Mondays and/or Thursdays. Setting weekly goals and kept posted during our meetings. A full breakdown of our weekly achievemtn can be found in the slide deck of P2.
+    </p>
+  </div>
+
+  <div id="Workshop2" class="w3-row-padding">
+    <h2>Workshop 2</h2>
+  
+    <div class="grid">
+      <img src="images/Workshop2/image 37.png" style="width:100%" onclick="onClick(this)" alt="Troubleshooted succesfully the camera access">
+      <img src="images/Workshop2/image 38.png" style="width:100%" onclick="onClick(this)" alt="Login in to WinSCP (which i also had to troubleshoot), to transfer the image from RPi to my computer">
+      <img src="images/Workshop2/image 39.png" style="width:100%" onclick="onClick(this)" alt="My first succesfull attempt taking a picture">
+    </div>
+    <h2>Action Research Testing</h2>
+    <p>I used AI to evaluate my approach on which sensors to pick during the 1st cycle.
+    </p>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+  
+  <!-- Project 1 Photo grid (modal) -->
+  <div id="Activity1" >
+    <h2>Action Research Cycle 1</h2>
+    <div class="grid">
+      <img src="images/Activity1/cycle1.1.png" style="width:100%" onclick="onClick(this)" alt="Collaborative Planning and Action: So, after hearing peer feedback from P1, I wanted to learn more about the Raspberry Pi. My objective for this research cycle was to define the physical computing we will use through research.
+Observation and Data Gathering: I researched Raspberry Pi models to find the ideal one and compared their features with those of the ESP32-CAM."> 
+      <img src="images/Activity1/cycle1.2.png" style="width:100%" onclick="onClick(this)" alt="Evaluation & Reconceptualization: After learning about both components, the ESP32Cam and the Raspberry Pi, I was uneasy about which one to choose because technically both could achieve our objectives, so I decided to ask for feedback from AI to help me compare the pros and cons of both components, considering the tight deadline of achieving the most before the term ended. AI suggested a Raspberry Pi because it would be faster and easier to develop with Python’s libraries and APIs; additionally, it would require less wired equipment."> 
+      <img src="images/Activity1/cycle1.3.png" style="width:100%" onclick="onClick(this)" alt="Further Experimentation: After deciding to use a Raspberry Pi, I relied heavily on AI to brainstorm and research further because, compared to the ESP32-CAM, I didn't find any specific image recognition tutorials. I researched further into the additional software and hardware we would need (such as the camera)."> 
+     <img src="images/Activity1/gabby1.png" style="width:100%" onclick="onClick(this)" alt="Here, I refined and updated the “Buddy” concept while narrowing down our target age group.
+"> 
+     <img src="images/Activity1/gabby2.png" style="width:100%" onclick="onClick(this)" alt="This shows the research I conducted and how it informed my design decisions.
+"> 
+     <img src="images/Activity1/gabby3.png" style="width:100%" onclick="onClick(this)" alt="This research explores how both parents and children interact with the system parents using the app, and children using the buddy.
+"> 
+     
+    </div>
+  </div>
+  
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+
+  <div id="Activity2" class="w3-row-padding">
+    <h2>Action Research Cycle 2</h2>
+    <div class="grid">
+      <img src="images/Activity2/cycle2.1.png" style="width:100%" onclick="onClick(this)" alt="Collaborative Planning and Action: For this Action Research cycle, my objective was to order the components, test the image recognition, the audio output and the ProtoPie connection. However, this was too much, so I only got to the point of testing the camera. Looking back, now that I have finished P2, I should have planned individual research cycles for each connection.Trying to include every feature in a single research phase was too ambitious for the time being.
+
+Observation and Data Gathering: I researched a video tutorial on setting up the Raspberry Pi.">
+      <img src="images/Activity2/cycle2.2.png" style="width:100%" onclick="onClick(this)" alt="Evaluation & Reconceptualization: I set up the Raspberry Pi Kit and troubleshooted the IMX219 Camera connection. Here is my first attempt to test the camera.">
+      <img src="images/Activity2/cycle2.3.png" style="width:100%" onclick="onClick(this)" alt="Further experimentation: I did multiple attempts to connect the camera and test its lens. Here is the third attempt, adjusting the lens's focus and the ideal height and distance between the camera and the object.">
+  <img src="images/Activity2/gabby4.png" style="width:100%" onclick="onClick(this)" alt="Here, I gathered inspiration from platforms like Pinterest and nutritional websites to shape early interaction ideas.
+"> 
+     <img src="images/Activity2/gabby5.png" style="width:100%" onclick="onClick(this)" alt="From this research, I selected wireframes and tested them with friends and family to understand what users find important in a nutritional app.
+"> 
+     <img src="images/Activity2/gabby6.png" style="width:100%" onclick="onClick(this)" alt="Based on that feedback, I refined the wireframes and mapped out a user flow aligned with user needs.
+"> 
+    </div>
+  </div>
+
+  <hr style="width:90%;border:5px solid grey;margin-top:80px" class="w3-round"></hr>
+  
+  <!-- Boilerplate -->
+  <div id="ProjectPrototype" class="w3-container" style="margin-top:75px">
+    <h1 class="w3-xxxlarge w3-text-red"><b>Project 2</b></h1>
+    <hr style="width:50px;border:5px solid red" class="w3-round">
+    <h2>Prototype Research and Development</h2>
+    <p>During this deliverable, I successfully set up the Raspberry Pi 4 from scratch, flashing the operating system, connecting to it remotely from my laptop, and troubleshooting every error along the way. I got the wide-angle camera working and confirmed it can capture a full plate clearly. I also created a Google Cloud account, enabled the Vision API, and transferred the credentials to the Raspberry Pi, leaving it ready for the food recognition script. Beyond the technical setup, I developed a strong understanding of the hardware and software involved in the project, and learned how to use AI as an effective troubleshooting tool, something that will allow me to move much faster in the next deliverable.
+    </p>
+    <img src="images/final/final.png" style="width:100%" onclick="onClick(this)" alt="Image captured using the IMX219 Camera Module and Raspberry Pi 4 Model B">
+  </div>
+  
+   <!-- Modal for full size images on click-->
+   <div id="modal01" class="w3-modal w3-grey" style="padding-top:0" onclick="this.style.display='none'">
+    <span class="w3-button w3-black w3-xxlarge w3-display-topright">×</span>
+    <div class="w3-modal-content w3-center w3-transparent" style ="padding:20px">
+      <img id="img01" class="w3-image">
+      <h2 id="caption"></h2>
+
+      <!-- <div id="urLink"></div> -->
+      <!-- <a id="urLink" class="container"><iframe class="responsive-iframe"></iframe></a> -->
+    <!-- </div> -->
+  </div>
+<!-- End page content -->
+</div>
+
+<!-- W3.CSS Container -->
+<div class="w3-light-grey w3-container w3-padding-32" style="margin-top:75px;padding-right:58px"><p class="w3-right">Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-opacity">w3.css</a></p></div>
+
+<script>
+
+// Modal Image Gallery
+function onClick(element) {
+  document.getElementById("img01").src = element.src;
+
+  document.getElementById("modal01").style.display = "block";
+  var captionText = document.getElementById("caption");
+  captionText.innerHTML = element.alt;
+
+  // var captionUrl = document.getElementById("urLink");
+  // captionUrl.innerHTML = element.url;
+
+  //document.getElementById("urLink").src = element.url;
+}
+</script>
+
+</body>
+</html>
